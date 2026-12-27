@@ -1,0 +1,23 @@
+{
+    "name": "kaboku-dev/payment-schedule",
+    "description": "Splits a price into an installment schedule, with sequential discounts and exact integer money arithmetic",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.3"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^12.5",
+        "phpstan/phpstan": "^2.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "Kaboku\\PaymentSchedule\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Kaboku\\PaymentSchedule\\Tests\\": "tests/"
+        }
+    }
+}
